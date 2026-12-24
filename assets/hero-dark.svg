@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1120"/>
+      <stop offset="1" stop-color="#131F38"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#38BDF8" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#334155" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020617" flood-opacity="0.38"/>
+    </filter>
+    <clipPath id="cardClip"><rect x="676" y="46" width="468" height="230" rx="16"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="920" cy="150" r="300" fill="url(#glow)"/>
+  <circle cx="120" cy="290" r="220" fill="url(#glow)"/>
+  <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+  <!-- Left identity block -->
+  <rect x="56" y="36" width="252" height="30" rx="15" fill="#0E2238" stroke="#38BDF8" stroke-opacity="0.45"/>
+  <circle cx="75" cy="51" r="4.5" fill="#10B981"/>
+  <text x="88" y="56" font-family="Consolas,'SFMono-Regular',monospace" font-size="13" font-weight="700" letter-spacing="0.8" fill="#38BDF8">2027 届 · 前端 / AI 全栈</text>
+
+  <text x="56" y="126" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="800" fill="#F8FAFC">邓宏俊</text>
+  <text x="226" y="124" font-family="Consolas,'SFMono-Regular',monospace" font-size="26" font-weight="600" fill="#38BDF8">@dhj-l</text>
+
+  <text x="56" y="176" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#F8FAFC">把 AI 想法，做成经得起线上检验的产品。</text>
+  <text x="56" y="210" font-family="Consolas,'SFMono-Regular','Microsoft YaHei',monospace" font-size="16" fill="#94A3B8">Vue 3 · TypeScript · NestJS · LLM Agent · RAG</text>
+
+  
+    <rect x="56" y="238" width="224" height="34" rx="17" fill="#152238" stroke="#26344D"/>
+    <circle cx="74" cy="255" r="4" fill="#10B981"/>
+    <text x="86" y="260" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Element Plus 贡献者</text>
+  
+    <rect x="292" y="238" width="202" height="34" rx="17" fill="#152238" stroke="#26344D"/>
+    <circle cx="310" cy="255" r="4" fill="#38BDF8"/>
+    <text x="322" y="260" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">11 个已合并开源 PR</text>
+  
+    <rect x="506" y="238" width="128" height="34" rx="17" fill="#152238" stroke="#26344D"/>
+    <circle cx="524" cy="255" r="4" fill="#818CF8"/>
+    <text x="536" y="260" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">AI 产品作者</text>
+
+  <text x="56" y="296" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#94A3B8">Live Product → ai-jl.top   |   Open Source → element-plus · tdesign-vue-next</text>
+
+  <!-- Right code card -->
+  <g filter="url(#shadow)">
+    <rect x="676" y="46" width="468" height="230" rx="16" fill="#0F172A" stroke="#26344D" stroke-width="1.5"/>
+  </g>
+  <g clip-path="url(#cardClip)">
+    <rect x="676" y="46" width="468" height="42" fill="#131E33"/>
+  </g>
+  <line x1="676" y1="88" x2="1144" y2="88" stroke="#26344D"/>
+  <circle cx="700" cy="67" r="5" fill="#FB7185"/>
+  <circle cx="718" cy="67" r="5" fill="#FBBF24"/>
+  <circle cx="736" cy="67" r="5" fill="#34D399"/>
+  <text x="910" y="72" text-anchor="middle" font-family="Consolas,'SFMono-Regular',monospace" font-size="13" fill="#94A3B8">profile.ts — dhj-l</text>
+  <rect x="1086" y="56" width="42" height="22" rx="6" fill="#0E2238"/>
+  <text x="1107" y="71" text-anchor="middle" font-family="Consolas,monospace" font-size="11" font-weight="700" fill="#38BDF8">TS</text>
+
+  <g font-family="Consolas,'SFMono-Regular','PingFang SC','Microsoft YaHei',monospace" font-size="16">
+    <text x="700" y="121" fill="#64748B">01</text>
+    <text x="732" y="121"><tspan fill="#C084FC">const</tspan><tspan fill="#F8FAFC"> engineer</tspan><tspan fill="#64748B"> = {</tspan></text>
+
+    <text x="700" y="147" fill="#64748B">02</text>
+    <text x="732" y="147"><tspan fill="#38BDF8">  role</tspan><tspan fill="#64748B">: </tspan><tspan fill="#7DD3FC">"Frontend &amp; AI Full-Stack"</tspan><tspan fill="#64748B">,</tspan></text>
+
+    <text x="700" y="173" fill="#64748B">03</text>
+    <text x="732" y="173"><tspan fill="#38BDF8">  focus</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#7DD3FC">"Agent"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#7DD3FC">"RAG"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#7DD3FC">"Vue 3"</tspan><tspan fill="#64748B">],</tspan></text>
+
+    <text x="700" y="199" fill="#64748B">04</text>
+    <text x="732" y="199"><tspan fill="#38BDF8">  oss</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#7DD3FC">"element-plus"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#7DD3FC">"tdesign"</tspan><tspan fill="#64748B">],</tspan></text>
+
+    <text x="700" y="225" fill="#64748B">05</text>
+    <text x="732" y="225"><tspan fill="#38BDF8">  ship</tspan><tspan fill="#64748B">: </tspan><tspan fill="#C084FC">async</tspan><tspan fill="#64748B"> (idea) =&gt; </tspan><tspan fill="#7DD3FC">"production"</tspan><tspan fill="#64748B">,</tspan></text>
+
+    <text x="700" y="251" fill="#64748B">06</text>
+    <text x="732" y="251"><tspan fill="#64748B">};</tspan></text>
+  </g>
+</svg>
