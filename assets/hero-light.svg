@@ -32,8 +32,7 @@
   <circle cx="75" cy="51" r="4.5" fill="#10B981"/>
   <text x="88" y="56" font-family="Consolas,'SFMono-Regular',monospace" font-size="13" font-weight="700" letter-spacing="0.8" fill="#0284C7">2027 届 · 前端 / AI 全栈</text>
 
-  <text x="56" y="126" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="52" font-weight="800" fill="#0F172A">邓宏俊</text>
-  <text x="226" y="124" font-family="Consolas,'SFMono-Regular',monospace" font-size="26" font-weight="600" fill="#0284C7">@dhj-l</text>
+  <text x="56" y="126" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="48" font-weight="800" fill="#0F172A">你好，我是 <tspan fill="#0284C7" font-family="Consolas,'SFMono-Regular',monospace">dhj-l</tspan></text>
 
   <text x="56" y="176" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#0F172A">把 AI 想法，做成经得起线上检验的产品。</text>
   <text x="56" y="210" font-family="Consolas,'SFMono-Regular','Microsoft YaHei',monospace" font-size="16" fill="#475569">Vue 3 · TypeScript · NestJS · LLM Agent · RAG</text>

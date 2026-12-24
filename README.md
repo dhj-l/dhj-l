@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-light.svg" width="100%" alt="邓宏俊 @dhj-l · 2027 届前端 / AI 全栈 · 把 AI 想法做成经得起线上检验的产品" />
+    <img src="./assets/hero-light.svg" width="100%" alt="dhj-l · 2027 届前端 / AI 全栈 · 把 AI 想法做成经得起线上检验的产品" />
   </picture>
 
   <p>
@@ -18,7 +18,7 @@
 <table>
   <tr>
     <td width="56%" valign="top">
-      你好，我是<strong>邓宏俊</strong>（<code>@dhj-l</code>），一名 2027 届开发者。<br />
+      你好，我是<strong>dhj-l</strong>，一名 2027 届开发者。<br />
       <strong>方向</strong>：前端开发 / AI 全栈 / AI Agent 工程。<br /><br />
       我习惯把一个想法真正推上线、交给真实用户去用，再对着报错和边界情况把它修稳——从浏览器里的 <strong>A4 精准分页、Web Audio 流式播放</strong>，到服务端的 <strong>NestJS 流式生成、Puppeteer 渲染与部署链路</strong>。<br /><br />
       🎯 <strong>正在关注 2027 届校招机会</strong>：前端开发 · AI 全栈 · AI Agent 工程方向，欢迎交流。
